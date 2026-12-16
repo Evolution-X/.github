@@ -16,7 +16,7 @@ An open-source Android ROM with Pixel polish, deep customization and monthly sec
 </div>
 
 > [!NOTE]
-> **Current focus: Android 17 (`cnb`).** New features, fixes and device bring-up land there first. Android 16 (`bka`) and Android 15 (`vic`) stay maintained with a stability-focused cadence.
+> **Current focus: Android 17 (`cnb`).** New features, fixes and device bring-up land there first. The Android 17 QPR2 rebase is in progress on `cnb-q2`. Android 16 (`bka`) and Android 15 (`vic`) stay maintained with a stability-focused cadence.
 
 ---
 
@@ -40,6 +40,7 @@ See the full list at [evolution-x.org/features](https://evolution-x.org/features
 | Branch | Status | Manifest |
 |--------|--------|----------|
 | 🔵 **Android 17** | ![Primary Focus](https://img.shields.io/badge/Primary%20Focus-FF6C37?style=flat-square) | [cnb](https://github.com/Evolution-X/manifest/tree/cnb) |
+| 🟠 **Android 17 QPR2** | ![In Progress](https://img.shields.io/badge/In%20Progress-F5A623?style=flat-square) | [cnb-q2](https://github.com/Evolution-X/manifest/tree/cnb-q2) |
 | 🟣 **Android 16 QPR2** | ![Maintained](https://img.shields.io/badge/Maintained-6C63FF?style=flat-square) | [bka](https://github.com/Evolution-X/manifest/tree/bka) |
 | 🟢 **Android 15** | ![Maintained](https://img.shields.io/badge/Maintained-00D4AA?style=flat-square) | [vic](https://github.com/Evolution-X/manifest/tree/vic) |
 
